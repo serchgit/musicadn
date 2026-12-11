@@ -16,13 +16,17 @@
   
 </head>
 <style>
-  
+  .tabla-himnario thead th:nth-child(2){width: 5rem !important;}
+  .tabla-himnario thead th:last-child{width: 5rem !important;}
+  .tabla-himnario tbody tr td:last-child{display:flex;justify-content:space-between;}
 </style>
 
 <body>
 <?php require_once("header.php");?>
   <section class="container bienvenida mt-3 p-2">
     <hr>
+    <div class="himnos-dia mb-3 d-flex justify-content-around flex-wrap">
+    </div>
     <div class="d-flex flex-wrap">
       <div class="contenedor col-12 col-lg-7 bg-dark p-3" id="contenedor">
         <h4 class="text-info text-center ">Bienaventurados son</h4>
@@ -98,7 +102,7 @@
   <script src="js/tether.min.js"></script>
   <script src="js/toastr.min.js"></script>
   <script src="js/listaHimnario.js"></script>
-  <script src="js/funcionesHimnario.js"></script>
+  <script src="js/funcionesHimnario.js?v=1.1"></script>
   <script>
     
     $(document).ready(function() {
